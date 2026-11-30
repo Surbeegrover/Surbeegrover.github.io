@@ -6,6 +6,10 @@ summary: "Agents fail on existing projects because of what they were never given
 tags: ["context-engineering", "agentic-ai", "sdlc", "grounding", "ai-agents"]
 ShowToc: true
 TocOpen: false
+cover:
+  image: "images/project-gap-cover.svg"
+  alt: "Four channels of knowledge feeding an agent, with a dashed box marking the missing project knowledge"
+  relative: false
 ---
 
 When an agent fails on an existing codebase, the post-mortem usually blames the model or the prompt. After designing agentic SDLCs across several projects, I think the cause is usually somewhere else. The knowledge the work depended on was never in a place the agent could reach.
@@ -15,6 +19,8 @@ I call that the project gap. This post defines it, shows where it comes from, an
 ## Four channels, one blind spot
 
 Knowledge reaches an agent through four channels. Each one has a different failure mode.
+
+![Four channels feed an agent: model weights, always-on context, retrieved context and enforcement by tooling. The project gap is the knowledge none of them carry.](/images/project-gap-four-channels.svg)
 
 | Channel | What it carries | Where it breaks |
 |---|---|---|
@@ -51,6 +57,8 @@ Attention is finite. As context grows, the model gets worse at using any single 
 
 So the target is the smallest set of high-signal facts: things the agent can't derive by reading the code, delivered through the channel that fits how the fact gets used.
 
+![For each SDLC stage from plan to deploy: what the agent needs that it cannot derive from the code, and which channel should deliver it.](/images/project-gap-context-by-stage.svg)
+
 ## It's a portfolio problem
 
 Across several projects, the same facts don't repeat. Some are shared, and some are specific to one system. Treating them as one pile of prompts is how teams end up with copies that drift apart.
@@ -60,6 +68,8 @@ I think about three layers:
 - **Practice level:** engineering standards, security rules, review and testing expectations. Shared, slow-changing, owned centrally.
 - **Project level:** architecture, domain model, conventions, decisions. Specific, changes with the system, owned by the project team.
 - **Task level:** the spec, acceptance criteria and the files that matter. Short-lived, produced per piece of work.
+
+![Three layers of context from practice to project to task, each with an owner and a rate of change. The more specific layer wins on conflict.](/images/project-gap-three-layers.svg)
 
 Each layer needs an owner, a change process and a precedence rule for conflicts. Context behaves like documentation: it drifts. Stale context is worse than none, because the agent trusts it. That means context is a versioned artifact with a lifecycle, and it needs a way to be tested. The simplest test I know is a small set of representative tasks per project that you re-run whenever the model or the context changes, so you can see whether quality moved.
 
