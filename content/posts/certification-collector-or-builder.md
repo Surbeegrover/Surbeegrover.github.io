@@ -23,7 +23,7 @@ I've taken several, so I score each one twice. This is a living post. I update i
 | Claude Architect track | Strongest on both scores, if your employer gets you in. |
 | Claude Certified Associate | Solid fundamentals, same access catch. |
 | OpenAI certificate courses | A free, structured on-ramp. Not a differentiator. |
-| Google Generative AI Leader | I sit it November 21. Scores added right after. |
+| Google Generative AI Leader | A broad map of Google's AI products and which one fits which need. Best for leaders and anyone choosing tools. |
 
 ## How I score
 
@@ -39,7 +39,7 @@ The two often disagree, and the gap is the interesting part.
 
 ## The scorecard
 
-*Facts as of November 20, 2026. Prices and rules change, so check the official page before you pay.*
+*Facts as of November 20, 2026, with the Google row rechecked on November 25. Prices and rules change, so check the official page before you pay.*
 
 | Certification | Cost | Length | Valid for | Signal | Builder |
 |---|---|---|---|---|---|
@@ -48,7 +48,7 @@ The two often disagree, and the gap is the interesting part.
 | **Claude Certified Associate** | $99 | 120 min | 12 months, free renewal assessment | 3 | 3 |
 | **Claude Architect track** | $125 to $175 by level | 120 min | 12 months, free renewal assessment | 4 | 4 |
 | **OpenAI certificate courses** | Not stated | Self-paced | Not stated | 2 | 3 |
-| **Google Generative AI Leader** | $99 | 90 min, 50 to 60 questions | 3 years | *after Nov 21* | *after Nov 21* |
+| **Google Generative AI Leader** | $99 | 90 min, 50 to 60 questions | 3 years, then renew through Google Skills | 3 | 3 |
 
 Three things stand out when you line them up.
 
@@ -92,11 +92,14 @@ These are courses inside ChatGPT, currently a pilot with select employers. The f
 **Take it if** you're new to AI and want a free, structured start.
 **Skip it if** you need a credential that carries weight with a skeptical reader.
 
-### Google Generative AI Leader: scores after November 21
+### Google Generative AI Leader: Signal 3, Builder 3
 
-I sit this one tomorrow, and I'll add scores and notes here right after. On paper it's the most accessible of the group: 90 minutes, 50 to 60 multiple-choice questions, $99, online or at a test center, no prerequisites, valid for three years. It covers generative AI fundamentals, Google Cloud's generative AI offerings, techniques for improving model output, and business strategy for generative AI.
+I passed this in November 2026. It's the most accessible of the group: 90 minutes, 50 to 60 multiple-choice questions, $99, online or at a test center, no prerequisites, valid for three years. Renewal runs through Google Skills courses instead of a re-sit.
 
-It's written for any role, technical or not. I'm curious how it reads from the technical side of the table.
+The exam is more about Google's products and services than about building anything. It introduces you to Google's AI solutions and helps you choose between them for different kinds of needs. I liked it for the content and the information. The official topic areas are generative AI fundamentals, Google Cloud's generative AI offerings, techniques for improving model output, and business strategy for generative AI.
+
+**Take it if** you lead or work with technical teams and want a clear map of the Google options and a credential that's easy to get.
+**Skip it if** you want hands-on technical depth.
 
 ## Pick by goal
 
@@ -105,7 +108,7 @@ It's written for any role, technical or not. I'm curious how it reads from the t
 | Already using Copilot daily and want a quick win | GH-300 | Cheap and fast, and it confirms what you do |
 | Putting agents into real delivery workflows | GH-600 | Evals, guardrails and orchestration are the point |
 | Designing on Claude at a partner organization | Claude Architect track | Closest to real system design |
-| A leader or non-technical and need AI fluency | Google Generative AI Leader | Broad, no prerequisites, three-year validity |
+| A leader or non-technical and need AI fluency | Google Generative AI Leader | A broad map of Google's AI options, no prerequisites, three-year validity |
 | New to AI and want a free, structured start | OpenAI certificate courses | Low cost, includes a hands-on project |
 
 ## How to prepare for any of them
@@ -140,7 +143,7 @@ If you can say yes to most of those, a certification is a bonus. If you can't, i
 
 ## Next up
 
-Google Generative AI Leader comes first, with scores right after. If there's another you'd like reviewed, tell me and I'll add it to the queue.
+I add a certification here each time I take one. If there's another you'd like reviewed, tell me and I'll add it to the queue.
 
 ## Sources
 
@@ -154,4 +157,5 @@ All facts are from the official pages below, checked November 20, 2026. Opinions
 
 ## Changelog
 
+- **November 30, 2026:** added Google Generative AI Leader with scores and renewal details.
 - **November 20, 2026:** first version.
