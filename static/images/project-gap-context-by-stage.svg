@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 444" width="900" height="444" role="img" aria-labelledby="t d">
+  <title id="t">Project knowledge by SDLC stage</title>
+  <desc id="d">For plan, build, review, test and deploy: what the agent cannot derive on its own, and the channel that should deliver it.</desc>
+  <style>
+    text { font-family: Inter, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .title { font-size: 18px; font-weight: 700; fill: #0F172A; }
+    .stage { font-size: 15px; font-weight: 700; fill: #FFFFFF; }
+    .lab { font-size: 11px; font-weight: 600; letter-spacing: 0.8px; fill: #64748B; }
+    .need { font-size: 12.5px; fill: #1F2937; }
+    .pill { font-size: 11.5px; font-weight: 600; }
+    .legend { font-size: 12px; fill: #475569; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="899" height="443" rx="14" fill="#FFFFFF" stroke="#D5DBE5"/>
+  <text x="36" y="44" class="title">What each stage needs that the agent can't derive</text>
+
+  <!-- stage headers -->
+  <polygon points="36,66 176,66 192,89 176,112 36,112" fill="#1E293B"/>
+  <text x="108" y="94" text-anchor="middle" class="stage">Plan</text>
+  <polygon points="204,66 344,66 360,89 344,112 204,112" fill="#1E293B"/>
+  <text x="276" y="94" text-anchor="middle" class="stage">Build</text>
+  <polygon points="372,66 512,66 528,89 512,112 372,112" fill="#1E293B"/>
+  <text x="444" y="94" text-anchor="middle" class="stage">Review</text>
+  <polygon points="540,66 680,66 696,89 680,112 540,112" fill="#1E293B"/>
+  <text x="612" y="94" text-anchor="middle" class="stage">Test</text>
+  <polygon points="708,66 848,66 864,89 848,112 708,112" fill="#1E293B"/>
+  <text x="780" y="94" text-anchor="middle" class="stage">Deploy</text>
+
+  <!-- needs cards -->
+  <rect x="36" y="126" width="156" height="140" rx="10" fill="#F8FAFC" stroke="#D5DBE5"/>
+  <rect x="204" y="126" width="156" height="140" rx="10" fill="#F8FAFC" stroke="#D5DBE5"/>
+  <rect x="372" y="126" width="156" height="140" rx="10" fill="#F8FAFC" stroke="#D5DBE5"/>
+  <rect x="540" y="126" width="156" height="140" rx="10" fill="#F8FAFC" stroke="#D5DBE5"/>
+  <rect x="708" y="126" width="156" height="140" rx="10" fill="#F8FAFC" stroke="#D5DBE5"/>
+
+  <text x="50" y="148" class="lab">AGENT NEEDS</text>
+  <text x="218" y="148" class="lab">AGENT NEEDS</text>
+  <text x="386" y="148" class="lab">AGENT NEEDS</text>
+  <text x="554" y="148" class="lab">AGENT NEEDS</text>
+  <text x="722" y="148" class="lab">AGENT NEEDS</text>
+
+  <!-- plan -->
+  <text x="50" y="172" class="need">Domain terms</text>
+  <text x="50" y="190" class="need">Business rules</text>
+  <text x="50" y="208" class="need">Past decisions and</text>
+  <text x="50" y="226" class="need">rejected options</text>
+  <!-- build -->
+  <text x="218" y="172" class="need">Conventions a</text>
+  <text x="218" y="190" class="need">linter can't check</text>
+  <text x="218" y="208" class="need">Internal libraries</text>
+  <text x="218" y="226" class="need">and versions</text>
+  <text x="218" y="244" class="need">Off-limits areas</text>
+  <!-- review -->
+  <text x="386" y="172" class="need">Team standards</text>
+  <text x="386" y="190" class="need">Architecture rules</text>
+  <text x="386" y="208" class="need">What past reviews</text>
+  <text x="386" y="226" class="need">flagged</text>
+  <!-- test -->
+  <text x="554" y="172" class="need">Definition of done</text>
+  <text x="554" y="190" class="need">Risk areas</text>
+  <text x="554" y="208" class="need">Flaky tests, data</text>
+  <text x="554" y="226" class="need">and environment rules</text>
+  <!-- deploy -->
+  <text x="722" y="172" class="need">Environment rules</text>
+  <text x="722" y="190" class="need">Rollout and rollback</text>
+  <text x="722" y="208" class="need">expectations</text>
+  <text x="722" y="226" class="need">Approvals</text>
+
+  <!-- delivery cards -->
+  <rect x="36" y="278" width="156" height="116" rx="10" fill="#F8FAFC" stroke="#D5DBE5"/>
+  <rect x="204" y="278" width="156" height="116" rx="10" fill="#F8FAFC" stroke="#D5DBE5"/>
+  <rect x="372" y="278" width="156" height="116" rx="10" fill="#F8FAFC" stroke="#D5DBE5"/>
+  <rect x="540" y="278" width="156" height="116" rx="10" fill="#F8FAFC" stroke="#D5DBE5"/>
+  <rect x="708" y="278" width="156" height="116" rx="10" fill="#F8FAFC" stroke="#D5DBE5"/>
+
+  <text x="50" y="300" class="lab">DELIVERED BY</text>
+  <text x="218" y="300" class="lab">DELIVERED BY</text>
+  <text x="386" y="300" class="lab">DELIVERED BY</text>
+  <text x="554" y="300" class="lab">DELIVERED BY</text>
+  <text x="722" y="300" class="lab">DELIVERED BY</text>
+
+  <!-- plan pills -->
+  <rect x="48" y="312" width="132" height="30" rx="15" fill="#E8F0FE" stroke="#2F5FB3"/>
+  <text x="114" y="331" text-anchor="middle" class="pill" fill="#2F5FB3">Retrieved on demand</text>
+
+  <!-- build pills -->
+  <rect x="216" y="312" width="132" height="30" rx="15" fill="#E6F4F1" stroke="#0F766E"/>
+  <text x="282" y="331" text-anchor="middle" class="pill" fill="#0F766E">Short always-on note</text>
+  <rect x="216" y="350" width="132" height="30" rx="15" fill="#E5E9F0" stroke="#334155"/>
+  <text x="282" y="369" text-anchor="middle" class="pill" fill="#334155">Lint and type rules</text>
+
+  <!-- review pill -->
+  <rect x="384" y="312" width="132" height="50" rx="14" fill="#E8F0FE" stroke="#2F5FB3"/>
+  <text x="450" y="333" text-anchor="middle" class="pill" fill="#2F5FB3">Retrieved, separate</text>
+  <text x="450" y="349" text-anchor="middle" class="pill" fill="#2F5FB3">from the builder</text>
+
+  <!-- test pills -->
+  <rect x="552" y="312" width="132" height="30" rx="15" fill="#E8F0FE" stroke="#2F5FB3"/>
+  <text x="618" y="331" text-anchor="middle" class="pill" fill="#2F5FB3">Retrieved per task</text>
+  <rect x="552" y="350" width="132" height="30" rx="15" fill="#E5E9F0" stroke="#334155"/>
+  <text x="618" y="369" text-anchor="middle" class="pill" fill="#334155">CI gates</text>
+
+  <!-- deploy pill -->
+  <rect x="720" y="312" width="132" height="30" rx="15" fill="#E5E9F0" stroke="#334155"/>
+  <text x="786" y="331" text-anchor="middle" class="pill" fill="#334155">Enforced by pipeline</text>
+
+  <!-- legend -->
+  <rect x="36" y="414" width="12" height="12" rx="3" fill="#E6F4F1" stroke="#0F766E"/>
+  <text x="54" y="425" class="legend">Always-on context</text>
+  <rect x="190" y="414" width="12" height="12" rx="3" fill="#E8F0FE" stroke="#2F5FB3"/>
+  <text x="208" y="425" class="legend">Retrieved context</text>
+  <rect x="340" y="414" width="12" height="12" rx="3" fill="#E5E9F0" stroke="#334155"/>
+  <text x="358" y="425" class="legend">Enforced by tooling</text>
+</svg>
