@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" width="900" height="410" role="img" aria-labelledby="t d">
+  <title id="t">How a story's context moves</title>
+  <desc id="d">A story folder holds the context for work in development and testing. In development it holds the parent feature and epic, sibling and child items, attachments and notes, and refinement transcripts. In testing it also holds the code pull requests. Only after the pull requests are approved and merged does the knowledge base change. Skills are pulled in by need.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: Inter, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .title { font-size: 18px; font-weight: 700; fill: #0F172A; }
+    .lab { font-size: 11px; font-weight: 600; letter-spacing: 0.8px; }
+    .item { font-size: 13px; fill: #1F2937; }
+    .sub { font-size: 12.5px; fill: #475569; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="899" height="409" rx="14" fill="#FFFFFF" stroke="#D5DBE5"/>
+  <text x="40" y="44" class="title">How a story's context moves</text>
+
+  <!-- story folder -->
+  <rect x="40" y="70" width="520" height="250" rx="14" fill="#F1F5F9" stroke="#2F5FB3" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="60" y="96" class="lab" fill="#2F5FB3">STORY FOLDER, WHILE THE WORK IS IN DEVELOPMENT AND TESTING</text>
+
+  <rect x="60" y="110" width="480" height="112" rx="10" fill="#FFFFFF" stroke="#2F5FB3" stroke-width="1.5"/>
+  <text x="78" y="132" class="lab" fill="#2F5FB3">PULLED FOR EVERY STORY</text>
+  <text x="78" y="156" class="item">Parent feature and epic</text>
+  <text x="78" y="174" class="item">Sibling and child items</text>
+  <text x="78" y="192" class="item">Attachments and notes</text>
+  <text x="78" y="210" class="item">Transcripts of refinement meetings</text>
+
+  <rect x="60" y="234" width="480" height="70" rx="10" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="78" y="256" class="lab" fill="#0F766E">ADDED WHEN THE STORY IS IN TESTING</text>
+  <text x="78" y="282" class="item">The code pull requests for the story</text>
+
+  <!-- arrow to KB -->
+  <text x="610" y="186" text-anchor="middle" class="sub">PR approved</text>
+  <text x="610" y="202" text-anchor="middle" class="sub">and merged</text>
+  <path d="M564,212 L656,212" stroke="#475569" stroke-width="1.8" fill="none" marker-end="url(#a)"/>
+
+  <!-- knowledge base -->
+  <rect x="660" y="70" width="200" height="250" rx="14" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="680" y="96" class="lab" fill="#0F766E">KNOWLEDGE BASE</text>
+  <text x="680" y="170" class="item">Describes what is</text>
+  <text x="680" y="188" class="item">merged and real.</text>
+  <text x="680" y="224" class="item">Unmerged work</text>
+  <text x="680" y="242" class="item">stays out of it.</text>
+
+  <!-- skills -->
+  <rect x="40" y="340" width="820" height="44" rx="12" fill="#FFFFFF" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="62" y="367" font-size="14" font-weight="700" fill="#334155">Skills</text>
+  <text x="112" y="367" class="sub">Domain and SDLC skills are pulled in by need, for whichever stage the story is in.</text>
+</svg>

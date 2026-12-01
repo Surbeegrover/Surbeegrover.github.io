@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" role="img" aria-labelledby="t d">
+  <title id="t">Where does this fact go?</title>
+  <desc id="d">A decision flow. If a tool can check it, enforce it. If it applies to nearly every task, make it always-on and keep it short. If it applies to a stage or kind of work, retrieve it by stage or skill. If it is specific to one story, keep it in the story folder. Otherwise, probably leave it out.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: Inter, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .title { font-size: 18px; font-weight: 700; fill: #0F172A; }
+    .q { font-size: 14.5px; font-weight: 600; fill: #1F2937; }
+    .ans { font-size: 15px; font-weight: 700; }
+    .sub { font-size: 12.5px; fill: #475569; }
+    .tag { font-size: 11.5px; font-weight: 600; fill: #64748B; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="899" height="539" rx="14" fill="#FFFFFF" stroke="#D5DBE5"/>
+  <text x="40" y="44" class="title">Where does this fact go?</text>
+
+  <!-- Q1 -->
+  <rect x="40" y="76" width="400" height="64" rx="12" fill="#F8FAFC" stroke="#D5DBE5" stroke-width="1.5"/>
+  <text x="62" y="114" class="q">Can a tool check it mechanically?</text>
+  <path d="M440,108 L516,108" stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <text x="456" y="100" class="tag">yes</text>
+  <rect x="520" y="76" width="340" height="64" rx="12" fill="#E5E9F0" stroke="#334155" stroke-width="1.5"/>
+  <text x="540" y="102" class="ans" fill="#334155">Enforce it</text>
+  <text x="540" y="122" class="sub">Lint, tests, pipeline gates, permissions</text>
+  <path d="M240,140 L240,172" stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <text x="252" y="162" class="tag">no</text>
+
+  <!-- Q2 -->
+  <rect x="40" y="176" width="400" height="64" rx="12" fill="#F8FAFC" stroke="#D5DBE5" stroke-width="1.5"/>
+  <text x="62" y="214" class="q">Does it apply to nearly every task?</text>
+  <path d="M440,208 L516,208" stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <text x="456" y="200" class="tag">yes</text>
+  <rect x="520" y="176" width="340" height="64" rx="12" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="540" y="202" class="ans" fill="#0F766E">Always-on</text>
+  <text x="540" y="222" class="sub">Keep it short and high signal</text>
+  <path d="M240,240 L240,272" stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <text x="252" y="262" class="tag">no</text>
+
+  <!-- Q3 -->
+  <rect x="40" y="276" width="400" height="64" rx="12" fill="#F8FAFC" stroke="#D5DBE5" stroke-width="1.5"/>
+  <text x="62" y="314" class="q">Does it apply to a stage or kind of work?</text>
+  <path d="M440,308 L516,308" stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <text x="456" y="300" class="tag">yes</text>
+  <rect x="520" y="276" width="340" height="64" rx="12" fill="#E8F0FE" stroke="#2F5FB3" stroke-width="1.5"/>
+  <text x="540" y="302" class="ans" fill="#2F5FB3">Retrieve it</text>
+  <text x="540" y="322" class="sub">Pulled by stage or by skill, when needed</text>
+  <path d="M240,340 L240,372" stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <text x="252" y="362" class="tag">no</text>
+
+  <!-- Q4 -->
+  <rect x="40" y="376" width="400" height="64" rx="12" fill="#F8FAFC" stroke="#D5DBE5" stroke-width="1.5"/>
+  <text x="62" y="414" class="q">Is it specific to one story?</text>
+  <path d="M440,408 L516,408" stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <text x="456" y="400" class="tag">yes</text>
+  <rect x="520" y="376" width="340" height="64" rx="12" fill="#E8F0FE" stroke="#2F5FB3" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="540" y="402" class="ans" fill="#2F5FB3">Story folder</text>
+  <text x="540" y="422" class="sub">Promote it only after the work merges</text>
+  <path d="M240,440 L240,472" stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <text x="252" y="462" class="tag">no</text>
+
+  <!-- leave out -->
+  <rect x="40" y="476" width="820" height="44" rx="12" fill="#FFF4E0" stroke="#B45309" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="62" y="503" font-size="14" font-weight="700" fill="#92400E">Probably leave it out.</text>
+  <text x="222" y="503" class="sub" style="fill:#78350F">If the agent can read it from the code, writing it down adds tokens and no knowledge.</text>
+</svg>
