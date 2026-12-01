@@ -6,6 +6,10 @@ summary: "My daughter needed someone to read her science bee practice questions 
 tags: ["alexa", "github-copilot", "build-log", "learning-in-public"]
 ShowToc: true
 TocOpen: false
+cover:
+  image: "images/alexa-skill-cover.svg"
+  alt: "Three clues worth three, two and one points, with a speaker sending sound waves"
+  relative: false
 ---
 
 Every evening, my daughter would ask me to read her science bee practice questions and keep her score.
