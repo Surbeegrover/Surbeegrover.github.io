@@ -4,6 +4,8 @@ date: 2026-12-01
 draft: false
 summary: "A free, local-first browser utility for spotting sensitive patterns in text before sharing with AI."
 tags: ["tools", "ai-productivity", "browser-utility"]
+series: ["Everyday AI"]
+series_weight: 2
 ShowToc: true
 TocOpen: false
 ---
