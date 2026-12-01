@@ -15,6 +15,7 @@ This is where I share what I build, what I learn, and what didn't work, as I go.
 - **AI across the software lifecycle:** planning, building, testing, reviewing, operating
 - **Governance:** human review, audit trails, and evals for AI-built software
 - **Leading AI adoption:** moving teams from AI access to confidence, repeatable workflows, and evidence of impact
+- **Everyday AI practice:** prompts and habits that make you a sharper thinker, writer and decision-maker
 - **Learning notes:** certifications, courses, and experiments
 
 ## Ground rules
