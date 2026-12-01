@@ -4,8 +4,14 @@ date: 2026-11-30
 draft: false
 summary: "Months from now someone will ask who approved a change and what the AI did. Most teams can't answer. Here is a seven-field record that takes two minutes per change, plus a template to copy."
 tags: ["governance", "audit", "ai-engineering", "checklist"]
+series: ["Governing AI-built software"]
+series_weight: 2
 ShowToc: true
 TocOpen: false
+cover:
+  image: "images/audit-trail-cover.svg"
+  alt: "A record card with seven checked fields, the last one highlighted for exceptions"
+  relative: false
 ---
 
 Imagine this question arrives six months after a change shipped: *who approved this, and what did the AI actually do?*
