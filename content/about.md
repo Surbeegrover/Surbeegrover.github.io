@@ -16,6 +16,7 @@ This is where I share what I build, what I learn, and what didn't work, as I go.
 - **Governance:** human review, audit trails, and evals for AI-built software
 - **Leading AI adoption:** moving teams from AI access to confidence, repeatable workflows, and evidence of impact
 - **Everyday AI practice:** prompts and habits that make you a sharper thinker, writer and decision-maker
+- **Small tools:** free browser utilities that run locally, like a pre-paste data safety scanner and a diagram playground
 - **Learning notes:** certifications, courses, and experiments
 
 ## Ground rules
