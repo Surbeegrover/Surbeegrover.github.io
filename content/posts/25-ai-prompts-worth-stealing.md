@@ -4,6 +4,8 @@ date: 2026-12-01
 draft: false
 summary: "25 copy-paste prompts to challenge your thinking, learn faster, sharpen writing and make better decisions. Downloadable Markdown libraries for ChatGPT, Claude and Gemini."
 tags: ["chatgpt", "claude", "gemini", "ai-prompts", "productivity"]
+series: ["Everyday AI"]
+series_weight: 1
 ShowToc: true
 TocOpen: false
 cover:
