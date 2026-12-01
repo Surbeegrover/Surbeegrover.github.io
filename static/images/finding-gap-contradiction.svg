@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-labelledby="t d">
+  <title id="t">When sources disagree</title>
+  <desc id="d">An illustrative example. A wiki says two services talk over a queue, the code calls the service directly, and a call transcript records a decision to move to events. The disagreement is a finding to resolve with the owner.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: Inter, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .title { font-size: 18px; font-weight: 700; fill: #0F172A; }
+    .lab { font-size: 11px; font-weight: 600; letter-spacing: 0.8px; }
+    .say { font-size: 14px; font-weight: 600; fill: #1F2937; }
+    .note { font-size: 12.5px; fill: #78350F; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="899" height="339" rx="14" fill="#FFFFFF" stroke="#D5DBE5"/>
+  <text x="40" y="44" class="title">When sources disagree (an illustrative example)</text>
+
+  <rect x="40" y="70" width="250" height="92" rx="12" fill="#E8F0FE" stroke="#2F5FB3" stroke-width="1.5"/>
+  <text x="58" y="96" class="lab" fill="#2F5FB3">WIKI SAYS</text>
+  <text x="58" y="124" class="say">Services A and B talk</text>
+  <text x="58" y="144" class="say">over a queue</text>
+
+  <rect x="325" y="70" width="250" height="92" rx="12" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="343" y="96" class="lab" fill="#0F766E">CODE SAYS</text>
+  <text x="343" y="124" class="say">Service A calls</text>
+  <text x="343" y="144" class="say">service B directly</text>
+
+  <rect x="610" y="70" width="250" height="92" rx="12" fill="#E5E9F0" stroke="#334155" stroke-width="1.5"/>
+  <text x="628" y="96" class="lab" fill="#334155">A CALL RECORDED</text>
+  <text x="628" y="124" class="say">A decision to move</text>
+  <text x="628" y="144" class="say">to events</text>
+
+  <path d="M165,162 L360,218" stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <path d="M450,162 L450,216" stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <path d="M735,162 L540,218" stroke="#475569" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+
+  <rect x="150" y="222" width="600" height="92" rx="12" fill="#FFF4E0" stroke="#B45309" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <text x="450" y="254" text-anchor="middle" font-size="15" font-weight="700" fill="#92400E">Three sources, three answers</text>
+  <text x="450" y="278" text-anchor="middle" class="note">Treat the disagreement as a finding. Confirm the truth with the owner,</text>
+  <text x="450" y="296" text-anchor="middle" class="note">then fix the source so the agent can trust it.</text>
+</svg>

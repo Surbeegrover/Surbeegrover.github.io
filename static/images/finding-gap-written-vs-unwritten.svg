@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-labelledby="t d">
+  <title id="t">What is written down and what never was</title>
+  <desc id="d">Above the waterline are the five sources an agent can ingest: wiki, code, database schema, work items and decision-call transcripts. Below it is knowledge that was never written down: habits, rejected options, domain rules, operational reality and who decides.</desc>
+  <style>
+    text { font-family: Inter, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .title { font-size: 18px; font-weight: 700; fill: #0F172A; }
+    .lab { font-size: 11px; font-weight: 600; letter-spacing: 0.8px; }
+    .chip { font-size: 14px; font-weight: 700; fill: #1E293B; }
+    .chipsub { font-size: 11.5px; fill: #475569; }
+    .gap { font-size: 13px; font-weight: 600; fill: #78350F; }
+    .foot { font-size: 12.5px; fill: #78350F; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="899" height="439" rx="14" fill="#FFFFFF" stroke="#D5DBE5"/>
+  <text x="40" y="44" class="title">What you can ingest, and what you can't</text>
+
+  <!-- written down -->
+  <rect x="24" y="64" width="852" height="130" rx="12" fill="#F1F5F9"/>
+  <text x="40" y="88" class="lab" fill="#475569">WRITTEN DOWN</text>
+
+  <rect x="40" y="104" width="152" height="68" rx="10" fill="#FFFFFF" stroke="#2F5FB3" stroke-width="1.5"/>
+  <text x="116" y="132" text-anchor="middle" class="chip">Wiki</text>
+  <text x="116" y="152" text-anchor="middle" class="chipsub">How it fits together</text>
+
+  <rect x="207" y="104" width="152" height="68" rx="10" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="283" y="132" text-anchor="middle" class="chip">Code and repos</text>
+  <text x="283" y="152" text-anchor="middle" class="chipsub">What it actually does</text>
+
+  <rect x="374" y="104" width="152" height="68" rx="10" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+  <text x="450" y="132" text-anchor="middle" class="chip">Database schema</text>
+  <text x="450" y="152" text-anchor="middle" class="chipsub">Shape of the data</text>
+
+  <rect x="541" y="104" width="152" height="68" rx="10" fill="#FFFFFF" stroke="#2F5FB3" stroke-width="1.5"/>
+  <text x="617" y="132" text-anchor="middle" class="chip">Work items</text>
+  <text x="617" y="152" text-anchor="middle" class="chipsub">Why this change</text>
+
+  <rect x="708" y="104" width="152" height="68" rx="10" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="784" y="132" text-anchor="middle" class="chip">Call transcripts</text>
+  <text x="784" y="152" text-anchor="middle" class="chipsub">Why we chose this</text>
+
+  <!-- waterline -->
+  <line x1="24" y1="212" x2="876" y2="212" stroke="#B45309" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="876" y="206" text-anchor="end" class="lab" fill="#B45309">THE WATERLINE</text>
+
+  <!-- never written down -->
+  <rect x="24" y="230" width="852" height="186" rx="12" fill="#FFF4E0"/>
+  <text x="40" y="254" class="lab" fill="#92400E">NEVER WRITTEN DOWN: THE GAP</text>
+
+  <rect x="40" y="268" width="152" height="68" rx="10" fill="#FFFFFF" stroke="#B45309" stroke-width="1.5"/>
+  <text x="116" y="296" text-anchor="middle" class="gap">Conventions that</text>
+  <text x="116" y="314" text-anchor="middle" class="gap">live in habit</text>
+
+  <rect x="207" y="268" width="152" height="68" rx="10" fill="#FFFFFF" stroke="#B45309" stroke-width="1.5"/>
+  <text x="283" y="296" text-anchor="middle" class="gap">Rejected options</text>
+  <text x="283" y="314" text-anchor="middle" class="gap">and the reasons</text>
+
+  <rect x="374" y="268" width="152" height="68" rx="10" fill="#FFFFFF" stroke="#B45309" stroke-width="1.5"/>
+  <text x="450" y="296" text-anchor="middle" class="gap">Domain rules in</text>
+  <text x="450" y="314" text-anchor="middle" class="gap">people's heads</text>
+
+  <rect x="541" y="268" width="152" height="68" rx="10" fill="#FFFFFF" stroke="#B45309" stroke-width="1.5"/>
+  <text x="617" y="296" text-anchor="middle" class="gap">Operational</text>
+  <text x="617" y="314" text-anchor="middle" class="gap">reality</text>
+
+  <rect x="708" y="268" width="152" height="68" rx="10" fill="#FFFFFF" stroke="#B45309" stroke-width="1.5"/>
+  <text x="784" y="296" text-anchor="middle" class="gap">Who decides and</text>
+  <text x="784" y="314" text-anchor="middle" class="gap">who approves</text>
+
+  <text x="40" y="372" class="foot">To reach this half, ask people, read review comments and incident notes,</text>
+  <text x="40" y="392" class="foot">and watch where the agent gets it wrong.</text>
+</svg>
