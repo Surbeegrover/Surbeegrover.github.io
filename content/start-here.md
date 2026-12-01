@@ -23,3 +23,4 @@ I write about getting gen AI to do real work on real software projects. If you'r
 - **Templates and checklists** from the posts are collected in the [toolkit](/toolkit/).
 - **Learning notes:** [which agentic AI certification to take](/posts/certification-collector-or-builder/), scored on signal and on what changes how you work.
 - **A build log:** [my first Alexa skill](/posts/alexa-science-bee-skill/), built in one evening with GitHub Copilot.
+- **Prompts to steal:** [25 AI prompts for ChatGPT, Claude and Gemini](/posts/25-ai-prompts-worth-stealing/), with downloadable Markdown libraries.
