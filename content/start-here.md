@@ -26,3 +26,4 @@ I write about getting gen AI to do real work on real software projects. If you'r
 - **Learning notes:** [which agentic AI certification to take](/posts/certification-collector-or-builder/), scored on signal and on what changes how you work.
 - **A build log:** [my first Alexa skill](/posts/alexa-science-bee-skill/), built in one evening with GitHub Copilot.
 - **Prompts to steal:** [25 AI prompts for ChatGPT, Claude and Gemini](/posts/25-ai-prompts-worth-stealing/), with downloadable Markdown libraries.
+- **Free browser tools:** the [AI Data Safety Scanner](/posts/ai-data-safety-scanner/), for checking text before you paste it into an AI tool, and the [Mermaid Diagram Playground](/posts/mermaid-diagram-playground/), for turning text into diagrams.
