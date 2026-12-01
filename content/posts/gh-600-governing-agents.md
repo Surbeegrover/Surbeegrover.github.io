@@ -3,9 +3,15 @@ title: "What the GH-600 Outline Says About Governing Agents"
 date: 2026-11-30
 draft: false
 summary: "Most agent content is about getting agents to do things. The GH-600 outline spends a quarter to a third of its weight on checking and constraining them. Here is each domain turned into a practice and a question you can ask your own team."
-tags: ["certifications", "agents", "governance", "ai-engineering"]
+tags: ["certifications", "agentic-ai", "governance", "ai-engineering"]
+series: ["Governing AI-built software"]
+series_weight: 1
 ShowToc: true
 TocOpen: false
+cover:
+  image: "images/gh-600-cover.svg"
+  alt: "Six numbered domains in a grid, with evaluation and guardrails highlighted"
+  relative: false
 ---
 
 Most writing about AI agents is about getting them to do more. The GitHub Agentic AI Developer certification (GH-600) is organized differently, and you can see it in the skills outline alone.

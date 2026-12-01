@@ -3,7 +3,9 @@ title: "The project gap in agentic SDLCs"
 date: 2026-11-30
 draft: false
 summary: "Agents fail on existing projects because of what they were never given, not what they can't do. Where that knowledge has to live, and why it's a portfolio problem and not a prompt problem."
-tags: ["context-engineering", "agentic-ai", "sdlc", "grounding", "ai-agents"]
+tags: ["context-engineering", "agentic-ai", "sdlc", "grounding"]
+series: ["Context engineering"]
+series_weight: 1
 ShowToc: true
 TocOpen: false
 cover:

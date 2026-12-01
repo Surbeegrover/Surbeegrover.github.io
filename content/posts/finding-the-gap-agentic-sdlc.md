@@ -4,6 +4,8 @@ date: 2026-11-30
 draft: false
 summary: "Before you can close the project gap you have to find it. The sources I start from, what each one can and can't tell an agent, and a checklist for spotting what no source carries."
 tags: ["context-engineering", "agentic-ai", "sdlc", "grounding", "knowledge-base"]
+series: ["Context engineering"]
+series_weight: 2
 ShowToc: true
 TocOpen: false
 cover:

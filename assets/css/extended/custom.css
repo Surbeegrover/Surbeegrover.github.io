@@ -26,3 +26,26 @@
   background: var(--brand-gold);
   color: #1b1f4b;
 }
+
+/* Background: faint knowledge-graph motif (dashed gold = the missing link) */
+body {
+  background-color: var(--theme);
+  background-image: url("/images/bg-light.svg");
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* PaperMod puts the "dark" class on <body>, so this is body.dark, not ".dark body" */
+body.dark {
+  background-image: url("/images/bg-dark.svg");
+}
+
+/* iOS handles fixed backgrounds poorly; let it scroll on small screens */
+@media (max-width: 768px) {
+  body,
+  body.dark {
+    background-attachment: scroll;
+  }
+}

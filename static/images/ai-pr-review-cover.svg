@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t">
+  <title id="t">Reviewing AI-written pull requests</title>
+  <style>
+    text { font-family: Inter, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  </style>
+  <rect width="1200" height="630" fill="#0F172A"/>
+
+  <text x="80" y="170" font-size="20" font-weight="700" letter-spacing="3" fill="#F59E0B">GOVERNING AI-BUILT SOFTWARE</text>
+  <text x="80" y="270" font-size="68" font-weight="800" fill="#FFFFFF">Reviewing</text>
+  <text x="80" y="350" font-size="68" font-weight="800" fill="#FFFFFF">AI-written PRs</text>
+  <text x="80" y="432" font-size="27" fill="#94A3B8">Ten questions and a template</text>
+  <text x="80" y="470" font-size="27" fill="#94A3B8">for code an AI wrote</text>
+  <text x="80" y="566" font-size="22" font-weight="600" fill="#CBD5E1">Surbee Grover</text>
+
+  <!-- motif: ten review checks in two columns, one flagged -->
+  <g fill="#1E293B" stroke="#14B8A6" stroke-width="2">
+    <rect x="800" y="120" width="40" height="40" rx="9"/>
+    <rect x="800" y="200" width="40" height="40" rx="9"/>
+    <rect x="800" y="280" width="40" height="40" rx="9"/>
+    <rect x="800" y="360" width="40" height="40" rx="9"/>
+    <rect x="800" y="440" width="40" height="40" rx="9"/>
+    <rect x="980" y="120" width="40" height="40" rx="9"/>
+    <rect x="980" y="200" width="40" height="40" rx="9"/>
+    <rect x="980" y="280" width="40" height="40" rx="9"/>
+    <rect x="980" y="360" width="40" height="40" rx="9"/>
+    <rect x="980" y="440" width="40" height="40" rx="9"/>
+  </g>
+  <!-- the flagged one: a test that was loosened -->
+  <rect x="800" y="360" width="40" height="40" rx="9" fill="#1E293B" stroke="#F59E0B" stroke-width="3"/>
+
+  <g fill="none" stroke="#14B8A6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M810 141 L817 148 L830 132"/>
+    <path d="M810 221 L817 228 L830 212"/>
+    <path d="M810 301 L817 308 L830 292"/>
+    <path d="M810 461 L817 468 L830 452"/>
+    <path d="M990 141 L997 148 L1010 132"/>
+    <path d="M990 221 L997 228 L1010 212"/>
+    <path d="M990 301 L997 308 L1010 292"/>
+    <path d="M990 381 L997 388 L1010 372"/>
+    <path d="M990 461 L997 468 L1010 452"/>
+  </g>
+  <path d="M820 369 L820 384" stroke="#F59E0B" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="820" cy="392" r="2.4" fill="#F59E0B"/>
+
+  <g fill="#64748B">
+    <rect x="856" y="135" width="90" height="10" rx="5"/>
+    <rect x="856" y="215" width="70" height="10" rx="5"/>
+    <rect x="856" y="295" width="100" height="10" rx="5"/>
+    <rect x="856" y="455" width="80" height="10" rx="5"/>
+    <rect x="1036" y="135" width="90" height="10" rx="5"/>
+    <rect x="1036" y="215" width="100" height="10" rx="5"/>
+    <rect x="1036" y="295" width="70" height="10" rx="5"/>
+    <rect x="1036" y="375" width="95" height="10" rx="5"/>
+    <rect x="1036" y="455" width="80" height="10" rx="5"/>
+  </g>
+  <rect x="856" y="375" width="110" height="10" rx="5" fill="#F59E0B"/>
+</svg>

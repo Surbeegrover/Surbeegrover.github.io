@@ -3,7 +3,9 @@ title: "Where agent context belongs: always-on, retrieved or enforced"
 date: 2026-11-30
 draft: false
 summary: "The same fact can help an agent or get in its way, depending on where you put it. How I split project knowledge between standing guidance, retrieval and enforcement, and a short test for deciding."
-tags: ["context-engineering", "agentic-ai", "sdlc", "ai-agents", "knowledge-base"]
+tags: ["context-engineering", "agentic-ai", "sdlc", "knowledge-base"]
+series: ["Context engineering"]
+series_weight: 3
 ShowToc: true
 TocOpen: false
 cover:

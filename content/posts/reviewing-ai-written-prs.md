@@ -4,8 +4,14 @@ date: 2026-11-30
 draft: false
 summary: "AI-written code can look more finished than it is. These ten questions focus a reviewer on what actually goes wrong, and the copy-paste template at the end puts them in every pull request."
 tags: ["code-review", "ai-engineering", "checklist"]
+series: ["Governing AI-built software"]
+series_weight: 3
 ShowToc: true
 TocOpen: false
+cover:
+  image: "images/ai-pr-review-cover.svg"
+  alt: "Ten review checkboxes in two columns, with one flagged"
+  relative: false
 ---
 
 AI-written code often arrives looking finished. It's formatted, commented and confident, and that's the problem. The usual review reflex of skimming for style and obvious mistakes lets a lot through.

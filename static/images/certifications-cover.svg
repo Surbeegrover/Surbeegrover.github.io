@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t">
+  <title id="t">Certification collector or builder</title>
+  <style>
+    text { font-family: Inter, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  </style>
+  <rect width="1200" height="630" fill="#0F172A"/>
+
+  <text x="80" y="170" font-size="20" font-weight="700" letter-spacing="3" fill="#F59E0B">CERTIFICATIONS</text>
+  <text x="80" y="270" font-size="68" font-weight="800" fill="#FFFFFF">Collector</text>
+  <text x="80" y="350" font-size="68" font-weight="800" fill="#FFFFFF">or builder?</text>
+  <text x="80" y="432" font-size="27" fill="#94A3B8">Scoring AI certifications on signal</text>
+  <text x="80" y="470" font-size="27" fill="#94A3B8">and what changes on Monday</text>
+  <text x="80" y="566" font-size="22" font-weight="600" fill="#CBD5E1">Surbee Grover</text>
+
+  <!-- motif: signal (up) against builder value (right) -->
+  <rect x="820" y="130" width="150" height="150" rx="14" fill="#1E293B" stroke="#64748B" stroke-width="2"/>
+  <rect x="986" y="130" width="150" height="150" rx="14" fill="#1E293B" stroke="#F59E0B" stroke-width="2.5"/>
+  <rect x="820" y="296" width="150" height="150" rx="14" fill="#1E293B" stroke="#64748B" stroke-width="2"/>
+  <rect x="986" y="296" width="150" height="150" rx="14" fill="#1E293B" stroke="#64748B" stroke-width="2"/>
+
+  <text x="895" y="212" text-anchor="middle" font-size="18" font-weight="600" fill="#94A3B8">Trophy</text>
+  <text x="895" y="378" text-anchor="middle" font-size="18" font-weight="600" fill="#94A3B8">Dust collector</text>
+  <text x="1061" y="378" text-anchor="middle" font-size="18" font-weight="600" fill="#94A3B8">Sleeper</text>
+
+  <circle cx="1061" cy="190" r="26" fill="#F59E0B"/>
+  <circle cx="1061" cy="190" r="11" fill="#0F172A"/>
+  <text x="1061" y="250" text-anchor="middle" font-size="18" font-weight="700" fill="#F59E0B">Unicorn</text>
+
+  <text x="978" y="484" text-anchor="middle" font-size="20" font-weight="600" fill="#94A3B8">Builder value</text>
+  <text x="790" y="288" text-anchor="middle" font-size="20" font-weight="600" fill="#94A3B8" transform="rotate(-90 790 288)">Signal</text>
+</svg>
