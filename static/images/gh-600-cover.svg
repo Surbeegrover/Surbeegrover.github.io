@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t">
+  <title id="t">GH-600 and governing agents</title>
+  <style>
+    text { font-family: Inter, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  </style>
+  <rect width="1200" height="630" fill="#0F172A"/>
+
+  <text x="80" y="170" font-size="20" font-weight="700" letter-spacing="3" fill="#F59E0B">GOVERNING AI-BUILT SOFTWARE</text>
+  <text x="80" y="270" font-size="68" font-weight="800" fill="#FFFFFF">GH-600 and</text>
+  <text x="80" y="350" font-size="68" font-weight="800" fill="#FFFFFF">governing agents</text>
+  <text x="80" y="432" font-size="27" fill="#94A3B8">Six domains as practices and questions</text>
+  <text x="80" y="470" font-size="27" fill="#94A3B8">for your own team</text>
+  <text x="80" y="566" font-size="22" font-weight="600" fill="#CBD5E1">Surbee Grover</text>
+
+  <!-- motif: six domains, evaluation (4) and guardrails (6) highlighted -->
+  <rect x="800" y="120" width="150" height="76" rx="14" fill="#1E293B" stroke="#64748B" stroke-width="2"/>
+  <rect x="966" y="120" width="150" height="76" rx="14" fill="#1E293B" stroke="#64748B" stroke-width="2"/>
+  <rect x="800" y="212" width="150" height="76" rx="14" fill="#1E293B" stroke="#64748B" stroke-width="2"/>
+  <rect x="966" y="212" width="150" height="76" rx="14" fill="#1E293B" stroke="#F59E0B" stroke-width="2.5"/>
+  <rect x="800" y="304" width="150" height="76" rx="14" fill="#1E293B" stroke="#64748B" stroke-width="2"/>
+  <rect x="966" y="304" width="150" height="76" rx="14" fill="#1E293B" stroke="#F59E0B" stroke-width="2.5"/>
+
+  <text x="875" y="170" text-anchor="middle" font-size="32" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="1041" y="170" text-anchor="middle" font-size="32" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="875" y="262" text-anchor="middle" font-size="32" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="1041" y="262" text-anchor="middle" font-size="32" font-weight="700" fill="#F59E0B">4</text>
+  <text x="875" y="354" text-anchor="middle" font-size="32" font-weight="700" fill="#FFFFFF">5</text>
+  <text x="1041" y="354" text-anchor="middle" font-size="32" font-weight="700" fill="#F59E0B">6</text>
+
+  <text x="800" y="436" font-size="20" font-weight="700" fill="#F59E0B">Evaluation and guardrails:</text>
+  <text x="800" y="466" font-size="20" fill="#94A3B8">a quarter to a third of the outline</text>
+</svg>
