@@ -14,6 +14,7 @@ This is where I share what I build, what I learn, and what didn't work, as I go.
 - **Spec-driven development:** what changes when the spec is the source of truth
 - **AI across the software lifecycle:** planning, building, testing, reviewing, operating
 - **Governance:** human review, audit trails, and evals for AI-built software
+- **Leading AI adoption:** moving teams from AI access to confidence, repeatable workflows, and evidence of impact
 - **Learning notes:** certifications, courses, and experiments
 
 ## Ground rules
