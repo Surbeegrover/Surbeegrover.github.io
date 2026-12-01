@@ -8,6 +8,8 @@ Everything here comes from a post, where you'll find the reasoning behind it. Co
 
 | Tool | Use it when | From |
 |---|---|---|
+| **[AI Data Safety Scanner](/tools/ai-data-safety-scanner.html)** | You want a local-first check for common sensitive-data patterns before sharing permitted text with an AI assistant | [The AI Data Safety Scanner: Check Before You Paste](/posts/ai-data-safety-scanner/) |
+| **[Mermaid Diagram Playground](/tools/mermaid-diagram-playground.html)** | You need to create a flowchart, sequence diagram, journey or timeline and export editable source or SVG | [Mermaid Diagram Playground: From Text to Diagram in Seconds](/posts/mermaid-diagram-playground/) |
 | Ten-question review checklist and pull request template | A pull request was written or heavily edited by AI | [Reviewing AI-Written Pull Requests: Ten Questions](/posts/reviewing-ai-written-prs/) |
 | Seven-field AI record | You want to answer "who approved this, and what did the AI do?" months later | [What to Record When AI Changes Your Code](/posts/minimal-ai-audit-trail/) |
 | Six-question governance self-check | You're putting agents into a delivery workflow and want a ten-minute gap check | [What the GH-600 Outline Says About Governing Agents](/posts/gh-600-governing-agents/) |
