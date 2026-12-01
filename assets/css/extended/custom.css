@@ -49,3 +49,24 @@ body.dark {
     background-attachment: scroll;
   }
 }
+
+/* PaperMod gives list pages (home, posts, series) body.list with its own background; match its specificity */
+body.list {
+  background-color: var(--theme);
+  background-image: url("/images/bg-light.svg");
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+body.dark.list {
+  background-image: url("/images/bg-dark.svg");
+}
+
+@media (max-width: 768px) {
+  body.list,
+  body.dark.list {
+    background-attachment: scroll;
+  }
+}
