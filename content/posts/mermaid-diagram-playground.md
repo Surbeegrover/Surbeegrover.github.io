@@ -4,6 +4,8 @@ date: 2026-12-01
 draft: false
 summary: "Write Mermaid diagrams, preview them in the browser and export editable source or SVG."
 tags: ["tools", "ai-productivity", "browser-utility"]
+series: ["Everyday AI"]
+series_weight: 3
 ShowToc: true
 TocOpen: false
 ---
