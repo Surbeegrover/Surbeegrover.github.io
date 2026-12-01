@@ -6,6 +6,10 @@ summary: "A new AI certification shows up almost every month. I scored the ones 
 tags: ["certifications", "ai-engineering", "learning-in-public"]
 ShowToc: true
 TocOpen: false
+cover:
+  image: "images/certifications-cover.svg"
+  alt: "A two by two grid of signal against builder value, with the high-signal, high-builder box marked"
+  relative: false
 ---
 
 A new AI certification now shows up almost every month. GitHub, Anthropic, OpenAI and Google each have one, and most reviews rank them by difficulty.
