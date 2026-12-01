@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t">
+  <title id="t">An Alexa skill in one evening</title>
+  <style>
+    text { font-family: Inter, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  </style>
+  <rect width="1200" height="630" fill="#0F172A"/>
+
+  <text x="80" y="170" font-size="20" font-weight="700" letter-spacing="3" fill="#F59E0B">BUILD LOG</text>
+  <text x="80" y="270" font-size="68" font-weight="800" fill="#FFFFFF">An Alexa skill</text>
+  <text x="80" y="350" font-size="68" font-weight="800" fill="#FFFFFF">in one evening</text>
+  <text x="80" y="432" font-size="27" fill="#94A3B8">A science bee quiz reader,</text>
+  <text x="80" y="470" font-size="27" fill="#94A3B8">built with GitHub Copilot</text>
+  <text x="80" y="566" font-size="22" font-weight="600" fill="#CBD5E1">Surbee Grover</text>
+
+  <!-- motif: a speaker, then three clues worth 3, 2 and 1 points -->
+  <rect x="800" y="106" width="18" height="28" rx="4" fill="#F59E0B"/>
+  <polygon points="818,106 836,92 836,148 818,134" fill="#F59E0B"/>
+  <path d="M851.4 101.6 A24 24 0 0 1 851.4 138.4" fill="none" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+  <path d="M863 87.8 A42 42 0 0 1 863 152.2" fill="none" stroke="#F59E0B" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <path d="M874.6 74 A60 60 0 0 1 874.6 166" fill="none" stroke="#F59E0B" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+
+  <rect x="800" y="220" width="300" height="56" rx="12" fill="#1E293B" stroke="#14B8A6" stroke-width="2"/>
+  <text x="824" y="257" font-size="24" font-weight="700" fill="#FFFFFF">3 points</text>
+  <rect x="800" y="296" width="232" height="56" rx="12" fill="#1E293B" stroke="#60A5FA" stroke-width="2"/>
+  <text x="824" y="333" font-size="24" font-weight="700" fill="#FFFFFF">2 points</text>
+  <rect x="800" y="372" width="164" height="56" rx="12" fill="#1E293B" stroke="#94A3B8" stroke-width="2"/>
+  <text x="824" y="409" font-size="24" font-weight="700" fill="#FFFFFF">1 point</text>
+</svg>
