@@ -14,5 +14,6 @@ Everything here comes from a post, where you'll find the reasoning behind it. Co
 | Gap audit and five team questions | You're taking on an existing project and want to find what an agent doesn't know | [Finding the gap](/posts/finding-the-gap-agentic-sdlc/) |
 | Placement test | You're deciding whether a fact should be always-on, retrieved or enforced | [Where agent context belongs](/posts/where-agent-context-belongs/) |
 | Five-question self-check and pick-by-goal table | You're choosing an AI certification, or checking what one can't tell you | [Certification Collector or Builder?](/posts/certification-collector-or-builder/) |
+| Four-condition adoption check and four leader questions | You're asking teams to use AI more and want to know whether the gap is confidence, not access | [AI Adoption Isn't a Tooling Problem. It's a Confidence Problem.](/posts/ai-adoption-confidence-problem/) |
 
 I add to this page when a post ends with something reusable.
