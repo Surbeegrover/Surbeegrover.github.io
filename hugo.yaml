@@ -18,6 +18,7 @@ minify:
 
 taxonomies:
   tag: tags
+  series: series
 
 outputs:
   home:
@@ -41,6 +42,11 @@ params:
   ShowRssButtonInSectionTermList: true
   comments: false
 
+  # Default social-share image (home page and any post without its own image).
+  # Must be a PNG or JPG: LinkedIn and most other sites do not render SVG previews.
+  # Add the file at static/images/og-default.png, then uncomment the next line.
+  # images: ["images/og-default.png"]
+
   assets:
     favicon: "favicon.svg"
     favicon16x16: "favicon.svg"
@@ -49,9 +55,11 @@ params:
 
   homeInfoParams:
     Title: "Hi, I'm Surbee 👋"
-    Content: >
+    Content: |
       I build things with gen AI: agents, specs, and tools that make software work better.
       This is where I share what I build, what I learn, and what didn't work, as I go.
+
+      **Start here:** [the project gap](/posts/project-gap-agentic-sdlc/), [where agent context belongs](/posts/where-agent-context-belongs/), and [a minimal audit trail](/posts/minimal-ai-audit-trail/). Or grab a checklist from the [toolkit](/toolkit/). You can also subscribe by [RSS](/index.xml).
 
   socialIcons:
     - name: github
@@ -72,23 +80,27 @@ params:
 
 menu:
   main:
+    - identifier: start
+      name: Start here
+      url: /start-here/
+      weight: 10
     - identifier: posts
       name: Posts
       url: /posts/
-      weight: 10
-    - identifier: archive
-      name: Archive
-      url: /archives/
       weight: 20
+    - identifier: series
+      name: Series
+      url: /series/
+      weight: 30
+    - identifier: toolkit
+      name: Toolkit
+      url: /toolkit/
+      weight: 40
     - identifier: search
       name: Search
       url: /search/
-      weight: 30
-    - identifier: tags
-      name: Tags
-      url: /tags/
-      weight: 40
+      weight: 50
     - identifier: about
       name: About
       url: /about/
-      weight: 50
+      weight: 60
