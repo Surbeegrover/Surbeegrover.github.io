@@ -4,6 +4,8 @@ date: 2026-12-01
 draft: false
 summary: "Access is a procurement decision. Adoption is an operating change. Why AI activity isn't the same as impact, and what gives teams confidence to use AI well."
 tags: ["ai-adoption", "engineering-leadership", "responsible-ai", "quality-engineering"]
+series: ["Leading AI-enabled teams"]
+series_weight: 1
 ShowToc: true
 TocOpen: false
 cover:
@@ -112,6 +114,6 @@ If those answers aren't clear, another training session probably isn't the next 
 
 The challenge isn't getting people comfortable with AI in the abstract.
 
-It's making them confident enough to apply it to work they are accountable for—with the judgment to recognize when not to.
+It's making them confident enough to apply it to work they are accountable for, with the judgment to recognize when not to.
 
 **Access creates possibility. Confidence makes it practical. Judgment makes it sustainable.**
